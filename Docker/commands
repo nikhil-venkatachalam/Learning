@@ -50,3 +50,11 @@ Delete container and images:
 3.docker image purne -a
 4.
 
+to check count:
+1.container count
+all container -docker ps -aq | wc -l
+running container - docker ps -q | wc -l
+
+2.docker image count
+docker imaged -q | wc -l
+
