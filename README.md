@@ -21,4 +21,5 @@ To install pip:
 pip install -r requirements.txt
 pytest
 
+<img width="851" height="341" alt="image" src="https://github.com/user-attachments/assets/7b347416-0c07-408a-bdde-7dc58dbe3e1f" />
 ![Uploading image.png…]()
